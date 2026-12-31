@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+property.md
+sbs-mobile/
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
